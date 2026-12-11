@@ -2,7 +2,7 @@
 
 Small browser games and layout studies I built while learning HTML, CSS and JavaScript, collected into one site.
 
-**Live demo:** https://frontend-playground.vercel.app
+**Live demo:** https://frontend-playground-enoch.vercel.app
 
 | Project | What it shows |
 |---|---|
